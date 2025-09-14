@@ -1,0 +1,918 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\0402u\\My project (5)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u307F\u3089\u3044\u30FC\u306A3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u307F\u3089\u3044\u30FC\u306A3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30A2\u30B9\u30DA\u30AF\u30C8\u6BD4\u7387.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30A2\u30B9\u30DA\u30AF\u30C8\u6BD4\u7387.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|c:\\users\\0402u\\my project (5)\\assets\\\uFF13d\\\u9CE5\u52D5\u304D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u9CE5\u52D5\u304D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F3\u8868\u793A\u975E\u8868\u793A1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F3\u8868\u793A\u975E\u8868\u793A1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F33\u52D5\u304D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F33\u52D5\u304D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u30B5\u30DC\u30C6\u30F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u30B5\u30DC\u30C6\u30F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u30B9\u30BF\u30FC\u30C8\u30DC\u30BF\u30F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u30B9\u30BF\u30FC\u30C8\u30DC\u30BF\u30F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\z\u66F4\u65B0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\z\u66F4\u65B0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30B2\u30FC\u30E0\u30AF\u30EA\u30A23d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30B2\u30FC\u30E0\u30AF\u30EA\u30A23d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u307F\u3089\u3044\u30FC\u306A3d2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u307F\u3089\u3044\u30FC\u306A3d2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u307F\u3089\u3044\u30FC\u306A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u307F\u3089\u3044\u30FC\u306A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u3068\u308A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u3068\u308A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u5207\u308A\u66FF\u3048.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u5207\u308A\u66FF\u3048.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u53F3\u30DC\u30BF\u30F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u53F3\u30DC\u30BF\u30F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30AB\u30E1\u30E9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30AB\u30E1\u30E9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u5236\u5FA1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u5236\u5FA1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u4E0A\u30DC\u30BF\u30F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u4E0A\u30DC\u30BF\u30F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\0402u\\My project (5)\\Assets\\\u307F\u3089\u3044\u30FC\u306A\u97F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\\u307F\u3089\u3044\u30FC\u306A\u97F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\0402u\\My project (5)\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Text.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Text.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\time.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\time.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u5236\u5FA1\u65D7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u5236\u5FA1\u65D7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AF\u30EA\u30A2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AF\u30EA\u30A2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u30B5\u30DC\u30C6\u30F33.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u30B5\u30DC\u30C6\u30F33.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5DE6\u30DC\u30BF\u30F33DB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\\uFF13D\\\u5DE6\u30DC\u30BF\u30F33DB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u53F3\u30DC\u30BF\u30F33DB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\\uFF13D\\\u53F3\u30DC\u30BF\u30F33DB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u30EB\u30FC\u30EB\u30DC\u30BF\u30F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u30EB\u30FC\u30EB\u30DC\u30BF\u30F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u53F3\u30DC\u30BF\u30F33d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u53F3\u30DC\u30BF\u30F33d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u5DE6\u30DC\u30BF\u30F33d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u5DE6\u30DC\u30BF\u30F33d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30DB\u30FC\u30E0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30DB\u30FC\u30E0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u4E0A\u30DC\u30BF\u30F33d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u4E0A\u30DC\u30BF\u30F33d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F32\u52D5\u304D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F32\u52D5\u304D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F3\u52D5\u304D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F3\u52D5\u304D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30DE\u30A6\u30B92.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30DE\u30A6\u30B92.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u53F3\u624B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u53F3\u624B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30DE\u30A6\u30B9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30DE\u30A6\u30B9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u3058\u304B\u3093.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u3058\u304B\u3093.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u30B5\u30DC\u30C6\u30F32.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u30B5\u30DC\u30C6\u30F32.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u80CC\u666F\u306E\u79FB\u52D51.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u80CC\u666F\u306E\u79FB\u52D51.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u80CC\u666F\u306E\u79FB\u52D5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u80CC\u666F\u306E\u79FB\u52D5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\maincamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\maincamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u5730\u9762.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u5730\u9762.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53F3\u624B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53F3\u624B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5730\u9762\uFF12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:Assets\\\uFF13D\\\u5730\u9762\uFF12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u7FBD\u5DE6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u7FBD\u5DE6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u7FBD\u53F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u7FBD\u53F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F3\u53E3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F3\u53E3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F3\u53F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F3\u53F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F3\u5DE6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u30B5\u30DC\u30C6\u30F3\u5DE6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u5DE6\u624B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u5DE6\u624B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u53F3\u8DB3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u53F3\u8DB3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\uFF13d\\\u5DE6\u8DB3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\uFF13d\\\u5DE6\u8DB3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\bgm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\bgm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|C:\\Users\\0402u\\My project (5)\\assets\\\u5DE6\u30DC\u30BF\u30F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760C3C8E-4038-4128-6F13-A5C3379F636E}|Assembly-CSharp.csproj|solutionrelative:assets\\\u5DE6\u30DC\u30BF\u30F3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\0402u\\My project (5)\\Assets\\\u65D7\u306E\u5236\u5FA1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\\u65D7\u306E\u5236\u5FA1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "\u3068\u308A.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u3068\u308A.cs",
+              "RelativeDocumentMoniker": "Assets\\\u3068\u308A.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u3068\u308A.cs",
+              "RelativeToolTip": "Assets\\\u3068\u308A.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAIwDUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-22T01:02:00.112Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "\u30B5\u30DC\u30C6\u30F3.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u30B5\u30DC\u30C6\u30F3.cs",
+              "RelativeDocumentMoniker": "Assets\\\u30B5\u30DC\u30C6\u30F3.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u30B5\u30DC\u30C6\u30F3.cs",
+              "RelativeToolTip": "Assets\\\u30B5\u30DC\u30C6\u30F3.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAIwAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T13:50:38.137Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "\u307F\u3089\u3044\u30FC\u306A\u97F3.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u307F\u3089\u3044\u30FC\u306A\u97F3.cs",
+              "RelativeDocumentMoniker": "Assets\\\u307F\u3089\u3044\u30FC\u306A\u97F3.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u307F\u3089\u3044\u30FC\u306A\u97F3.cs",
+              "RelativeToolTip": "Assets\\\u307F\u3089\u3044\u30FC\u306A\u97F3.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-08T23:46:46.661Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "\u30B5\u30DC\u30C6\u30F33\u52D5\u304D.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F33\u52D5\u304D.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F33\u52D5\u304D.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F33\u52D5\u304D.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F33\u52D5\u304D.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAIwFYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T15:35:12.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "\u30B5\u30DC\u30C6\u30F3\u8868\u793A\u975E\u8868\u793A1.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u8868\u793A\u975E\u8868\u793A1.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u8868\u793A\u975E\u8868\u793A1.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u8868\u793A\u975E\u8868\u793A1.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u8868\u793A\u975E\u8868\u793A1.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwvyoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T08:05:58.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Z\u66F4\u65B0.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\Z\u66F4\u65B0.cs",
+              "RelativeDocumentMoniker": "Assets\\Z\u66F4\u65B0.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\Z\u66F4\u65B0.cs",
+              "RelativeToolTip": "Assets\\Z\u66F4\u65B0.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T14:55:39.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "\u307F\u3089\u3044\u30FC\u306A.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u307F\u3089\u3044\u30FC\u306A.cs",
+              "RelativeDocumentMoniker": "Assets\\\u307F\u3089\u3044\u30FC\u306A.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u307F\u3089\u3044\u30FC\u306A.cs",
+              "RelativeToolTip": "Assets\\\u307F\u3089\u3044\u30FC\u306A.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwv00AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T17:17:54.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "\u30B2\u30FC\u30E0\u30AF\u30EA\u30A23D.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B2\u30FC\u30E0\u30AF\u30EA\u30A23D.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30B2\u30FC\u30E0\u30AF\u30EA\u30A23D.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B2\u30FC\u30E0\u30AF\u30EA\u30A23D.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30B2\u30FC\u30E0\u30AF\u30EA\u30A23D.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T06:19:41.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "\u53F3\u30DC\u30BF\u30F33DB.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u53F3\u30DC\u30BF\u30F33DB.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u53F3\u30DC\u30BF\u30F33DB.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u53F3\u30DC\u30BF\u30F33DB.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u53F3\u30DC\u30BF\u30F33DB.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T07:02:58.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u30A2\u30B9\u30DA\u30AF\u30C8\u6BD4\u7387.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30A2\u30B9\u30DA\u30AF\u30C8\u6BD4\u7387.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30A2\u30B9\u30DA\u30AF\u30C8\u6BD4\u7387.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30A2\u30B9\u30DA\u30AF\u30C8\u6BD4\u7387.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30A2\u30B9\u30DA\u30AF\u30C8\u6BD4\u7387.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T12:47:51.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u307F\u3089\u3044\u30FC\u306A3D.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u307F\u3089\u3044\u30FC\u306A3D.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u307F\u3089\u3044\u30FC\u306A3D.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u307F\u3089\u3044\u30FC\u306A3D.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u307F\u3089\u3044\u30FC\u306A3D.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAzwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T10:59:03.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "\u30B9\u30BF\u30FC\u30C8\u30DC\u30BF\u30F3.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u30B9\u30BF\u30FC\u30C8\u30DC\u30BF\u30F3.cs",
+              "RelativeDocumentMoniker": "Assets\\\u30B9\u30BF\u30FC\u30C8\u30DC\u30BF\u30F3.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u30B9\u30BF\u30FC\u30C8\u30DC\u30BF\u30F3.cs",
+              "RelativeToolTip": "Assets\\\u30B9\u30BF\u30FC\u30C8\u30DC\u30BF\u30F3.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-29T13:55:42.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "\u307F\u3089\u3044\u30FC\u306A3D2.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u307F\u3089\u3044\u30FC\u306A3D2.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u307F\u3089\u3044\u30FC\u306A3D2.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u307F\u3089\u3044\u30FC\u306A3D2.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u307F\u3089\u3044\u30FC\u306A3D2.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvzYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T03:37:07.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "\u5207\u308A\u66FF\u3048.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u5207\u308A\u66FF\u3048.cs",
+              "RelativeDocumentMoniker": "Assets\\\u5207\u308A\u66FF\u3048.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u5207\u308A\u66FF\u3048.cs",
+              "RelativeToolTip": "Assets\\\u5207\u308A\u66FF\u3048.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAmwFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T04:08:39.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "\u53F3\u30DC\u30BF\u30F3.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u53F3\u30DC\u30BF\u30F3.cs",
+              "RelativeDocumentMoniker": "Assets\\\u53F3\u30DC\u30BF\u30F3.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u53F3\u30DC\u30BF\u30F3.cs",
+              "RelativeToolTip": "Assets\\\u53F3\u30DC\u30BF\u30F3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T13:46:14.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "\u5236\u5FA1\u65D7.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5236\u5FA1\u65D7.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u5236\u5FA1\u65D7.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5236\u5FA1\u65D7.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u5236\u5FA1\u65D7.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABFwBIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T06:53:34.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "\u4E0A\u30DC\u30BF\u30F3.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u4E0A\u30DC\u30BF\u30F3.cs",
+              "RelativeDocumentMoniker": "Assets\\\u4E0A\u30DC\u30BF\u30F3.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u4E0A\u30DC\u30BF\u30F3.cs",
+              "RelativeToolTip": "Assets\\\u4E0A\u30DC\u30BF\u30F3.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-11T01:46:56.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "\u9CE5\u52D5\u304D.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u9CE5\u52D5\u304D.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u9CE5\u52D5\u304D.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u9CE5\u52D5\u304D.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u9CE5\u52D5\u304D.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T15:43:17.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "\u30AB\u30E1\u30E9.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30AB\u30E1\u30E9.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30AB\u30E1\u30E9.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30AB\u30E1\u30E9.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30AB\u30E1\u30E9.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T17:06:36.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "\u5236\u5FA1.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u5236\u5FA1.cs",
+              "RelativeDocumentMoniker": "Assets\\\u5236\u5FA1.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u5236\u5FA1.cs",
+              "RelativeToolTip": "Assets\\\u5236\u5FA1.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAIwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T09:53:46.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "\u5DE6\u30DC\u30BF\u30F33D.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5DE6\u30DC\u30BF\u30F33D.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u5DE6\u30DC\u30BF\u30F33D.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5DE6\u30DC\u30BF\u30F33D.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u5DE6\u30DC\u30BF\u30F33D.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T16:46:46.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "\u5DE6\u30DC\u30BF\u30F33DB.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5DE6\u30DC\u30BF\u30F33DB.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u5DE6\u30DC\u30BF\u30F33DB.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5DE6\u30DC\u30BF\u30F33DB.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u5DE6\u30DC\u30BF\u30F33DB.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T07:05:06.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC3D.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC3D.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC3D.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC3D.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC3D.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T07:49:21.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Text.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Text.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Text.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Text.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Text.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T08:40:43.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "\u65D7\u306E\u5236\u5FA1.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u65D7\u306E\u5236\u5FA1.cs",
+              "RelativeDocumentMoniker": "Assets\\\u65D7\u306E\u5236\u5FA1.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u65D7\u306E\u5236\u5FA1.cs",
+              "RelativeToolTip": "Assets\\\u65D7\u306E\u5236\u5FA1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T07:06:27.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "time.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\time.cs",
+              "RelativeDocumentMoniker": "Assets\\time.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\time.cs",
+              "RelativeToolTip": "Assets\\time.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:29:01.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AF\u30EA\u30A2.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AF\u30EA\u30A2.cs",
+              "RelativeDocumentMoniker": "Assets\\\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AF\u30EA\u30A2.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AF\u30EA\u30A2.cs",
+              "RelativeToolTip": "Assets\\\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AF\u30EA\u30A2.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T09:07:33.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "\u30B5\u30DC\u30C6\u30F33.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u30B5\u30DC\u30C6\u30F33.cs",
+              "RelativeDocumentMoniker": "Assets\\\u30B5\u30DC\u30C6\u30F33.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u30B5\u30DC\u30C6\u30F33.cs",
+              "RelativeToolTip": "Assets\\\u30B5\u30DC\u30C6\u30F33.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T11:16:23.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC.cs",
+              "RelativeDocumentMoniker": "Assets\\\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC.cs",
+              "RelativeToolTip": "Assets\\\u307F\u3089\u3044\u30FC\u306A\u30B2\u30FC\u30E0\u30AA\u30FC\u30D0\u30FC.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAIwEYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T06:24:03.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "\u30EB\u30FC\u30EB\u30DC\u30BF\u30F3.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u30EB\u30FC\u30EB\u30DC\u30BF\u30F3.cs",
+              "RelativeDocumentMoniker": "Assets\\\u30EB\u30FC\u30EB\u30DC\u30BF\u30F3.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u30EB\u30FC\u30EB\u30DC\u30BF\u30F3.cs",
+              "RelativeToolTip": "Assets\\\u30EB\u30FC\u30EB\u30DC\u30BF\u30F3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T10:01:35.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "\u53F3\u30DC\u30BF\u30F33D.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u53F3\u30DC\u30BF\u30F33D.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u53F3\u30DC\u30BF\u30F33D.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u53F3\u30DC\u30BF\u30F33D.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u53F3\u30DC\u30BF\u30F33D.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvw4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T16:43:18.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "\u53F3\u624B.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u53F3\u624B.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u53F3\u624B.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u53F3\u624B.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u53F3\u624B.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T16:36:33.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "\u30DE\u30A6\u30B9.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30DE\u30A6\u30B9.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30DE\u30A6\u30B9.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30DE\u30A6\u30B9.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30DE\u30A6\u30B9.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T07:25:03.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "\u30DB\u30FC\u30E0.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30DB\u30FC\u30E0.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30DB\u30FC\u30E0.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30DB\u30FC\u30E0.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30DB\u30FC\u30E0.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T04:48:21.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "\u4E0A\u30DC\u30BF\u30F33D.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u4E0A\u30DC\u30BF\u30F33D.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u4E0A\u30DC\u30BF\u30F33D.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u4E0A\u30DC\u30BF\u30F33D.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u4E0A\u30DC\u30BF\u30F33D.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvxYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T17:34:13.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "\u30B5\u30DC\u30C6\u30F32\u52D5\u304D.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F32\u52D5\u304D.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F32\u52D5\u304D.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F32\u52D5\u304D.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F32\u52D5\u304D.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAIwFMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T15:11:47.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "\u30B5\u30DC\u30C6\u30F3\u52D5\u304D.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u52D5\u304D.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u52D5\u304D.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u52D5\u304D.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u52D5\u304D.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAIwFsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T13:55:23.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "\u30DE\u30A6\u30B92.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30DE\u30A6\u30B92.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30DE\u30A6\u30B92.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30DE\u30A6\u30B92.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30DE\u30A6\u30B92.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T07:35:49.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "\u80CC\u666F\u306E\u79FB\u52D5.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u80CC\u666F\u306E\u79FB\u52D5.cs",
+              "RelativeDocumentMoniker": "Assets\\\u80CC\u666F\u306E\u79FB\u52D5.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u80CC\u666F\u306E\u79FB\u52D5.cs",
+              "RelativeToolTip": "Assets\\\u80CC\u666F\u306E\u79FB\u52D5.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T22:45:05.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "\u30B5\u30DC\u30C6\u30F32.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u30B5\u30DC\u30C6\u30F32.cs",
+              "RelativeDocumentMoniker": "Assets\\\u30B5\u30DC\u30C6\u30F32.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u30B5\u30DC\u30C6\u30F32.cs",
+              "RelativeToolTip": "Assets\\\u30B5\u30DC\u30C6\u30F32.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T06:48:44.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "\u80CC\u666F\u306E\u79FB\u52D51.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u80CC\u666F\u306E\u79FB\u52D51.cs",
+              "RelativeDocumentMoniker": "Assets\\\u80CC\u666F\u306E\u79FB\u52D51.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u80CC\u666F\u306E\u79FB\u52D51.cs",
+              "RelativeToolTip": "Assets\\\u80CC\u666F\u306E\u79FB\u52D51.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T00:54:13.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "\u3058\u304B\u3093.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u3058\u304B\u3093.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u3058\u304B\u3093.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u3058\u304B\u3093.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u3058\u304B\u3093.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T09:28:51.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "maincamera.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\maincamera.cs",
+              "RelativeDocumentMoniker": "Assets\\maincamera.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\maincamera.cs",
+              "RelativeToolTip": "Assets\\maincamera.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-22T00:44:30.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "\u5730\u9762.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5730\u9762.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u5730\u9762.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5730\u9762.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u5730\u9762.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T17:06:49.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "\u30B5\u30DC\u30C6\u30F3\u53F3\u624B.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53F3\u624B.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53F3\u624B.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53F3\u624B.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53F3\u624B.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T14:42:23.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "\u5730\u9762\uFF12.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5730\u9762\uFF12.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u5730\u9762\uFF12.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5730\u9762\uFF12.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u5730\u9762\uFF12.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T17:18:41.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "\u7FBD\u53F3.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u7FBD\u53F3.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u7FBD\u53F3.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u7FBD\u53F3.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u7FBD\u53F3.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAkwDkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T15:52:48.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "\u5DE6\u624B.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5DE6\u624B.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u5DE6\u624B.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5DE6\u624B.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u5DE6\u624B.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAACQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T15:17:02.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "\u53F3\u8DB3.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u53F3\u8DB3.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u53F3\u8DB3.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u53F3\u8DB3.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u53F3\u8DB3.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvw4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T15:24:59.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "\u5DE6\u8DB3.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5DE6\u8DB3.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u5DE6\u8DB3.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u5DE6\u8DB3.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u5DE6\u8DB3.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAQwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T15:30:48.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "\u30B5\u30DC\u30C6\u30F3\u5DE6.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u5DE6.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u5DE6.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u5DE6.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u5DE6.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwDsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T16:42:25.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "\u30B5\u30DC\u30C6\u30F3\u53E3.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53E3.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53E3.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53E3.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53E3.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAADwvyYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T16:46:37.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "\u30B5\u30DC\u30C6\u30F3\u53F3.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53F3.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53F3.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53F3.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u30B5\u30DC\u30C6\u30F3\u53F3.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T16:44:31.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "\u7FBD\u5DE6.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u7FBD\u5DE6.cs",
+              "RelativeDocumentMoniker": "Assets\\\uFF13D\\\u7FBD\u5DE6.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\uFF13D\\\u7FBD\u5DE6.cs",
+              "RelativeToolTip": "Assets\\\uFF13D\\\u7FBD\u5DE6.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwDkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T16:42:22.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "BGM.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\BGM.cs",
+              "RelativeDocumentMoniker": "Assets\\BGM.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\BGM.cs",
+              "RelativeToolTip": "Assets\\BGM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-11T01:44:49.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "\u5DE6\u30DC\u30BF\u30F3.cs",
+              "DocumentMoniker": "C:\\Users\\0402u\\My project (5)\\Assets\\\u5DE6\u30DC\u30BF\u30F3.cs",
+              "RelativeDocumentMoniker": "Assets\\\u5DE6\u30DC\u30BF\u30F3.cs",
+              "ToolTip": "C:\\Users\\0402u\\My project (5)\\Assets\\\u5DE6\u30DC\u30BF\u30F3.cs",
+              "RelativeToolTip": "Assets\\\u5DE6\u30DC\u30BF\u30F3.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwBsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T13:53:55.751Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
